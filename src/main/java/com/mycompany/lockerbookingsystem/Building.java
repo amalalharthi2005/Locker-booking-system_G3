@@ -25,6 +25,15 @@ public class Building {
     public void addLocker(Locker locker) {
         lockers.add(locker);
     }
+    
+    public Locker getLocker(int lockerID) {
+        for (Locker locker : lockers) {
+            if (locker.getLockerID() == lockerID) {
+                return locker;
+            }
+        }
+        return null;
+    }
 
     public void displayBuildings() {
         System.out.println(buildingID + " - " + buildingName);

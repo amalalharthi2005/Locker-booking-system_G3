@@ -2,7 +2,7 @@ package com.mycompany.lockerbookingsystem;
 
 public class Locker {
 
-    private int lockerID;
+     private int lockerID;
     private String lockerStatus;
 
     public Locker(int lockerID, String lockerStatus) {
@@ -20,5 +20,17 @@ public class Locker {
 
     public boolean checkAvailability() {
         return lockerStatus.equals("Available");
+    }
+
+    public void updateStatus(String newStatus) {
+        this.lockerStatus = newStatus;
+    }
+
+    public boolean reserveLocker() {
+        if (checkAvailability()) {
+            updateStatus("Reserved");
+            return true;
+        }
+        return false;
     }
 }
