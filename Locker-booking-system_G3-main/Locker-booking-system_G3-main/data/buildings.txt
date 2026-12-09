@@ -1,0 +1,8 @@
+1,Faculty of Science
+2,Faculty of Computing and Information Technology
+3,Faculty of Law
+4,Faculty of Engineering
+5,Faculty of Economics and Administration
+6,Faculty of Arts and Humanities
+7,Faculty of Communication and Media
+8,Faculty of Human Sciences and Design
